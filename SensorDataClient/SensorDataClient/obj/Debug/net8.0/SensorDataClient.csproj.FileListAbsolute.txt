@@ -1,0 +1,15 @@
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\bin\Debug\net8.0\SensorDataClient.exe
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\bin\Debug\net8.0\SensorDataClient.deps.json
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\bin\Debug\net8.0\SensorDataClient.runtimeconfig.json
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\bin\Debug\net8.0\SensorDataClient.dll
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\bin\Debug\net8.0\SensorDataClient.pdb
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\obj\Debug\net8.0\SensorDataClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\obj\Debug\net8.0\SensorDataClient.AssemblyInfoInputs.cache
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\obj\Debug\net8.0\SensorDataClient.AssemblyInfo.cs
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\obj\Debug\net8.0\SensorDataClient.csproj.CoreCompileInputs.cache
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\obj\Debug\net8.0\SensorDataClient.dll
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\obj\Debug\net8.0\refint\SensorDataClient.dll
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\obj\Debug\net8.0\SensorDataClient.pdb
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\obj\Debug\net8.0\SensorDataClient.genruntimeconfig.cache
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\obj\Debug\net8.0\ref\SensorDataClient.dll
+C:\Users\alex\OneDrive - Alexander Israel Itkin a freelancer\Desktop\interview\solution client server api\SensorDataClient\SensorDataClient\bin\Debug\net8.0\sensor_data.csv

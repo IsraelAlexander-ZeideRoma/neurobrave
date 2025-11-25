@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alex\\OneDrive - Alexander Israel Itkin a freelancer\\Desktop\\interview\\solution client server api\\SensorDataServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|C:\\Users\\alex\\OneDrive - Alexander Israel Itkin a freelancer\\Desktop\\interview\\solution client server api\\SensorDataServer\\Readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|solutionrelative:Readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|C:\\Users\\alex\\OneDrive - Alexander Israel Itkin a freelancer\\Desktop\\interview\\solution client server api\\DESIGN.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84EB7AFF-1E23-4F6A-874E-DD648C256C24}|SensorDataServer\\SensorDataServer.csproj|c:\\users\\alex\\onedrive - alexander israel itkin a freelancer\\desktop\\interview\\solution client server api\\sensordataserver\\sensordataserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84EB7AFF-1E23-4F6A-874E-DD648C256C24}|SensorDataServer\\SensorDataServer.csproj|solutionrelative:sensordataserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Readme.txt",
+              "DocumentMoniker": "C:\\Users\\alex\\OneDrive - Alexander Israel Itkin a freelancer\\Desktop\\interview\\solution client server api\\SensorDataServer\\Readme.txt",
+              "RelativeDocumentMoniker": "Readme.txt",
+              "ToolTip": "C:\\Users\\alex\\OneDrive - Alexander Israel Itkin a freelancer\\Desktop\\interview\\solution client server api\\SensorDataServer\\Readme.txt",
+              "RelativeToolTip": "Readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-25T08:13:31.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DESIGN.md",
+              "DocumentMoniker": "C:\\Users\\alex\\OneDrive - Alexander Israel Itkin a freelancer\\Desktop\\interview\\solution client server api\\DESIGN.md",
+              "RelativeDocumentMoniker": "..\\DESIGN.md",
+              "ToolTip": "C:\\Users\\alex\\OneDrive - Alexander Israel Itkin a freelancer\\Desktop\\interview\\solution client server api\\DESIGN.md",
+              "RelativeToolTip": "..\\DESIGN.md",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAAALoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-25T06:14:09.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alex\\OneDrive - Alexander Israel Itkin a freelancer\\Desktop\\interview\\solution client server api\\SensorDataServer\\SensorDataServer\\Program.cs",
+              "RelativeDocumentMoniker": "SensorDataServer\\Program.cs",
+              "ToolTip": "C:\\Users\\alex\\OneDrive - Alexander Israel Itkin a freelancer\\Desktop\\interview\\solution client server api\\SensorDataServer\\SensorDataServer\\Program.cs",
+              "RelativeToolTip": "SensorDataServer\\Program.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAUwE4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:25:24.092Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

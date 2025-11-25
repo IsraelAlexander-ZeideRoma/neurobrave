@@ -1,0 +1,20 @@
+﻿timestamp_ms,device_id,channel,value
+1678886400000,sensor-A,acc_x,9.81
+1678886401000,sensor-A,acc_y,0.05
+1678886402000,sensor-B,temp,25.4
+1678886403000,sensor-A,acc_x,9.805
+1678886404000,sensor-B,temp,25.6
+1678886405000,sensor-A,acc_y,0.04
+1678886406000,sensor-C,press,101.3
+1678886407000,sensor-A,acc_x,9.815
+1678886408000,sensor-B,temp,25.55
+1678886409000,sensor-C,press,101.4
+1678886410000,sensor-B,temp,25.3
+1678886411000,sensor-A,acc_y,0.06
+1678886412000,sensor-C,press,101.35
+1678886413000,sensor-A,acc_x,9.8
+1678886414000,sensor-B,temp,25.45
+invalid date,sensor-X,channel-Y,10.0 // Malformed timestamp
+1678886415000,sensor-D,,1.0 // Missing channel
+1678886416000,sensor-E,flow,NotANumber // Invalid value
+1678886417000,sensor-F,light // Too few fields
